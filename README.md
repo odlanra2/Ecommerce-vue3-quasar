@@ -4,7 +4,7 @@ Como instalar:
 
 Descargar repositorio
 
-https://github.com/odlanra2/Ecommerce-vue3-quasar.git
+git clone https://github.com/odlanra2/Ecommerce-vue3-quasar.git
 
 cd Ecommerce-vue3-quasar
 
